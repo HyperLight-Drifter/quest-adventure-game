@@ -19,21 +19,30 @@ AI usage: Claude AI was involved in creation of the system. No training data gen
 - Both Abilities and Inventory have buttons to expand or collapse all entries at once.
 - A Notes tab with a rich text editor.
 
+<img width="596" height="701" alt="image" src="https://github.com/user-attachments/assets/6ef2d2a1-9e16-4111-bfb8-9b6dcffe7598" />
+<img width="608" height="702" alt="image" src="https://github.com/user-attachments/assets/932145b4-bb61-41ee-94f5-a7f162189510" />
+
 ### NPC Sheets
 - Similar to the Character sheet, tracking HP, Attack, and Armor.
 - A Description tab used both for features and for any other important description (e.g. profiles from the Character Catalog).
 - Features are created the same way as character abilities, so the NPC sheet can host either. Unlike on the Character sheet, abilities on an NPC sheet aren't grouped by learning path or order, and AP costs are hidden.
+
+<img width="603" height="935" alt="image" src="https://github.com/user-attachments/assets/abde7880-82a9-4415-99b3-5c475111267b" />
 
 ### Abilities
 - Fields for name, learning path, learning path order, and description.
 - Writing any number followed by "AP." (e.g. "2 AP.") turns it into an interactive button once the ability is placed on a character sheet and unfolded.
 - A "Roll the Die" checkbox serves two purposes: it reveals fields for custom roll results, and it adds a roll button to the ability's unfolded view on the character or NPC sheet.
 
+<img width="510" height="938" alt="image" src="https://github.com/user-attachments/assets/aa746932-82cc-4cde-93e9-ae4648ac216e" />
+
 ### Items
 - Fields for name, rarity, and description.
 - Writing any number followed by "AP." (e.g. "2 AP.") turns it into an interactive button once the item is placed on a character sheet and unfolded.
 - Writing any number followed by "damage." (e.g. "2 damage.") turns it into a non-interactive damage icon, matching the one used in the core rulebook.
 - Like abilities, items have a "Roll the Die" checkbox that reveals custom roll result fields and adds a roll button to their unfolded view.
+
+<img width="508" height="941" alt="image" src="https://github.com/user-attachments/assets/ac9b5d33-fbcc-4752-9f25-b095c5cf77b9" />
 
 ### Combat Tracker
 - combatants are divided between PCs and NPCs and can be freely dragged between those groups
